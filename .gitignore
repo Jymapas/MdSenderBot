@@ -1,0 +1,6 @@
+/.env
+/bin/Debug/net10.0
+/obj
+/*.md
+!/AGENTS.md
+!/CLAUDE.md
